@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#faf9f5">
+<title>朝夕 · Windows 与 Android 下载</title>
+<meta name="description" content="把待办、长期计划和日常记事交给 Codex，电脑本地保存，手机扫码查看。">
+<link rel="icon" href="logo.svg">
+<style>
+*{box-sizing:border-box}
+body{margin:auto;max-width:1220px;padding:0 5%;color:#19364a;background:#faf9f5;font:16px/1.8 system-ui,"Microsoft YaHei",sans-serif}
+a{color:#28556b;text-underline-offset:4px}
+a:hover{color:#b54430}
+header,footer,header b,.actions,.actions a{display:flex;align-items:center}
+header,footer{justify-content:space-between;padding:21px 0;border-bottom:1px solid #d5dddb}
+header,footer,.fine{font-size:14px;color:#516774}
+header b{font:700 25px Georgia,"STZhongsong",serif;color:#19364a;gap:9px;letter-spacing:.13em}
+header img{width:40px}
+.hero{display:grid;grid-template-columns:.94fr 1.18fr;gap:6%;align-items:center;margin:76px auto}
+.badge{font:600 13px/1.5 system-ui;color:#ae492e;letter-spacing:.12em}
+h1,h2{font-family:Georgia,"STZhongsong","Songti SC",serif;letter-spacing:.015em}
+h1{font-size:clamp(31px,3.6vw,50px);line-height:1.42;margin:14px 0}
+h2{font-size:27px;margin:0 0 20px}
+p{margin:12px 0;color:#465f6c}
+.actions{gap:10px;flex-wrap:wrap;margin:26px auto 14px}
+.actions a{background:#1c3c4f;color:white;gap:9px;padding:11px 16px;font-size:15px;font-weight:600;border-radius:9px;text-decoration:none;line-height:1.7}
+.actions .android{background:#dbe6e7;color:#19364a}
+.actions a:hover{background:#a8402c;color:white}
+.actions svg{width:19px;fill:currentColor}
+.preview{display:block;width:100%;box-shadow:0 18px 50px #19364a1c;border-radius:14px;border:1px solid #d9dfda}
+.guide{padding:36px 0;border-top:1px solid #d5dddb}
+.steps{display:grid;grid-template-columns:1fr 1fr 1fr;gap:4%}
+h3{margin:0;font-size:18px;font-weight:600}
+h3 span{font:italic 23px Georgia;color:#b54430;margin-right:10px}
+.steps p{font-size:15px}
+details{padding:15px 0;border-top:1px solid #d5dddb}
+summary{cursor:pointer;font-weight:600}
+footer{border-top:1px solid #d5dddb;border-bottom:0;gap:15px;flex-wrap:wrap}
+@media(max-width:880px){.hero,.steps{display:block}.hero{margin:40px auto 35px}.preview{max-width:620px;margin:36px auto 0}.steps p{margin-bottom:24px}.actions a{flex:1;justify-content:center;padding:12px 8px;font-size:14px;white-space:nowrap}h1{font-size:36px}.guide{padding:26px 0}}
+@media(max-width:355px){.actions a{flex-basis:100%}}
+</style>
+</head>
+<body>
+<header><b><img src="logo.svg" alt="">朝夕</b><a href="https://github.com/takukaiyo/DistApp/releases/tag/zhaoxi-v1.0.0">版本说明 ↗</a></header>
+<main>
+<section class="hero"><div><div class="badge">朝夕　/　1.0.0</div>
+<h1>把日常说给 Codex，<br>打开朝夕就能看。</h1>
+<p>一句话记下待办、长期计划和日常见闻。记录留在自己的电脑上，手机扫码就能查看。</p>
+<div class="actions">
+<a href="https://github.com/takukaiyo/DistApp/releases/download/zhaoxi-v1.0.0/Zhaoxi-Setup-1.0.0-x64.exe"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M1 4l9-1v8H1zm11-1.3L23 1v10H12zM1 13h9v8l-9-1zm11 0h11v10l-11-1.7z"/></svg>Windows 下载</a>
+<a class="android" href="https://github.com/takukaiyo/DistApp/releases/download/zhaoxi-v1.0.0/Zhaoxi-1.0.0.apk"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill-rule="evenodd" d="M1 18q.6-6 5.7-8.7L4 4.8l1.1-.6 2.8 4.5q4.1-1.6 8.2 0l2.8-4.5 1.1.6-2.7 4.5Q22.4 12 23 18zm5.3-4a1.1 1.1 0 1 0 2.2 0 1.1 1.1 0 1 0-2.2 0m9.2 0a1.1 1.1 0 1 0 2.2 0 1.1 1.1 0 1 0-2.2 0"/></svg>安卓 APK 下载</a>
+</div>
+<p class="fine">Windows 10 / 11 x64 · 105.8 MB<br>Android 8.0 及以上 · 261 KB</p>
+</div><img class="preview" src="preview.png" alt="朝夕桌面端示例，左侧是待办与长期计划，右侧是日常记事"></section>
+<section class="guide"><h2>第一次使用</h2>
+<div class="steps">
+<div><h3><span>01</span>打开电脑端</h3><p>安装并启动朝夕。右击托盘图标，选择「安装 Windows Codex 技能」。在 Codex 里新建对话，试着说「朝夕，帮我记下明天还书」。</p></div>
+<div><h3><span>02</span>选好网络</h3><p>点击电脑右上角的手机图标。手机和电脑在同一可信局域网时选 WLAN 或以太网，远程查看时选两端互通的 WireGuard 网络。</p></div>
+<div><h3><span>03</span>扫码查看</h3><p>打开安卓端，点「扫码连接」，扫描电脑上的一次性二维码。也可以用系统相机扫码。查看时请保持电脑端运行。</p></div>
+</div></section>
+<details><summary>怎么更新？</summary><p>电脑端点右上角下载图标，或在托盘里选「软件更新」。安卓端点顶部「软件更新」。应用会验证版本清单签名和安装包的 SHA-256，确认后才启动安装。安卓更新需要系统安装授权。</p></details>
+<details><summary>安装时提示未知发布者怎么办？</summary><p>Windows 安装包尚无 Authenticode 证书，请先核对 <a href="https://github.com/takukaiyo/DistApp/releases/download/zhaoxi-v1.0.0/SHA256SUMS.txt">SHA-256 校验值</a> 和下载来源。APK 使用朝夕发布证书签名。请只从本页或官方 GitHub Releases 下载。</p></details>
+<details><summary>手机为什么显示未配对？</summary><p>二维码 90 秒内有效，使用一次后失效。页面离线超过两分钟、电脑重启或切换网络地址后需要重新扫码。只允许一台查看设备，换手机前可在电脑端断开配对。</p></details>
+<details><summary>数据与权限</summary><p>GitHub 只分发程序和更新。日志保存在电脑本地，手机只读。配对页面通过 HTTP 加载，请在可信网络使用。安卓相机用于扫码，安装权限用于更新。使用 Codex 时，交给 AI 的内容按你所使用的服务和设置处理。</p></details>
+</main>
+<footer><span>朝夕 · Zhaoxi</span><a href="https://github.com/takukaiyo/DistApp/releases">GitHub Releases ↗</a></footer>
+</body></html>
