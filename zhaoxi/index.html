@@ -4,7 +4,7 @@
 <meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#faf9f5">
 <title>朝夕 · Windows 与 Android 下载</title>
-<meta name="description" content="把待办、长期计划和日常记事交给 Codex，电脑本地保存，手机扫码查看。">
+<meta name="description" content="把待办、长期计划和日常记事交给 Codex，电脑本地保存，手机配对后自动重连。">
 <link rel="icon" href="logo.svg">
 <style>
 *{box-sizing:border-box}
@@ -41,27 +41,27 @@ footer{border-top:1px solid #d5dddb;border-bottom:0;gap:15px;flex-wrap:wrap}
 </style>
 </head>
 <body>
-<header><b><img src="logo.svg" alt="">朝夕</b><a href="https://github.com/takukaiyo/DistApp/releases/tag/zhaoxi-v1.0.0">版本说明 ↗</a></header>
+<header><b><img src="logo.svg" alt="">朝夕</b><a href="https://github.com/takukaiyo/DistApp/releases/tag/zhaoxi-v1.1.0">版本说明 ↗</a></header>
 <main>
-<section class="hero"><div><div class="badge">朝夕　/　1.0.0</div>
+<section class="hero"><div><div class="badge">朝夕　/　1.1.0</div>
 <h1>把日常说给 Codex，<br>打开朝夕就能看。</h1>
-<p>一句话记下待办、长期计划和日常见闻。记录留在自己的电脑上，手机扫码就能查看。</p>
+<p>一句话记下待办、长期计划和日常见闻。记录留在自己的电脑上，手机配对一次，之后自动重连。</p>
 <div class="actions">
-<a href="https://github.com/takukaiyo/DistApp/releases/download/zhaoxi-v1.0.0/Zhaoxi-Setup-1.0.0-x64.exe"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M1 4l9-1v8H1zm11-1.3L23 1v10H12zM1 13h9v8l-9-1zm11 0h11v10l-11-1.7z"/></svg>Windows 下载</a>
-<a class="android" href="https://github.com/takukaiyo/DistApp/releases/download/zhaoxi-v1.0.0/Zhaoxi-1.0.0.apk"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill-rule="evenodd" d="M1 18q.6-6 5.7-8.7L4 4.8l1.1-.6 2.8 4.5q4.1-1.6 8.2 0l2.8-4.5 1.1.6-2.7 4.5Q22.4 12 23 18zm5.3-4a1.1 1.1 0 1 0 2.2 0 1.1 1.1 0 1 0-2.2 0m9.2 0a1.1 1.1 0 1 0 2.2 0 1.1 1.1 0 1 0-2.2 0"/></svg>安卓 APK 下载</a>
+<a href="https://github.com/takukaiyo/DistApp/releases/download/zhaoxi-v1.1.0/Zhaoxi-Setup-1.1.0-x64.exe"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M1 4l9-1v8H1zm11-1.3L23 1v10H12zM1 13h9v8l-9-1zm11 0h11v10l-11-1.7z"/></svg>Windows 下载</a>
+<a class="android" href="https://github.com/takukaiyo/DistApp/releases/download/zhaoxi-v1.1.0/Zhaoxi-1.1.0.apk"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill-rule="evenodd" d="M1 18q.6-6 5.7-8.7L4 4.8l1.1-.6 2.8 4.5q4.1-1.6 8.2 0l2.8-4.5 1.1.6-2.7 4.5Q22.4 12 23 18zm5.3-4a1.1 1.1 0 1 0 2.2 0 1.1 1.1 0 1 0-2.2 0m9.2 0a1.1 1.1 0 1 0 2.2 0 1.1 1.1 0 1 0-2.2 0"/></svg>安卓 APK 下载</a>
 </div>
-<p class="fine">Windows 10 / 11 x64 · 105.8 MB<br>Android 8.0 及以上 · 261 KB</p>
+<p class="fine">Windows 10 / 11 x64 · 105.7 MB<br>Android 8.0 及以上 · 353 KB</p>
 </div><img class="preview" src="preview.png" alt="朝夕桌面端示例，左侧是待办与长期计划，右侧是日常记事"></section>
 <section class="guide"><h2>第一次使用</h2>
 <div class="steps">
 <div><h3><span>01</span>打开电脑端</h3><p>安装并启动朝夕。右击托盘图标，选择「安装 Windows Codex 技能」。在 Codex 里新建对话，试着说「朝夕，帮我记下明天还书」。</p></div>
-<div><h3><span>02</span>选好网络</h3><p>点击电脑右上角的手机图标。手机和电脑在同一可信局域网时选 WLAN 或以太网，远程查看时选两端互通的 WireGuard 网络。</p></div>
-<div><h3><span>03</span>扫码查看</h3><p>打开安卓端，点「扫码连接」，扫描电脑上的一次性二维码。也可以用系统相机扫码。查看时请保持电脑端运行。</p></div>
+<div><h3><span>02</span>查找电脑</h3><p>安卓端在局域网内自动查找朝夕电脑。选中自己的电脑，点「请求连接」。如果使用 WireGuard 找不到设备，点电脑右上角手机图标显示二维码，再用安卓端「扫码添加」。</p></div>
+<div><h3><span>03</span>电脑确认</h3><p>核对手机和电脑上的六位数字，一致后在电脑上点「同意」。查看时保持电脑运行。以后手机会记住电脑，短暂离线后可自动重连。</p></div>
 </div></section>
 <details><summary>怎么更新？</summary><p>电脑端点右上角下载图标，或在托盘里选「软件更新」。安卓端点顶部「软件更新」。应用会验证版本清单签名和安装包的 SHA-256，确认后才启动安装。安卓更新需要系统安装授权。</p></details>
-<details><summary>安装时提示未知发布者怎么办？</summary><p>Windows 安装包尚无 Authenticode 证书，请先核对 <a href="https://github.com/takukaiyo/DistApp/releases/download/zhaoxi-v1.0.0/SHA256SUMS.txt">SHA-256 校验值</a> 和下载来源。APK 使用朝夕发布证书签名。请只从本页或官方 GitHub Releases 下载。</p></details>
-<details><summary>手机为什么显示未配对？</summary><p>二维码 90 秒内有效，使用一次后失效。页面离线超过两分钟、电脑重启或切换网络地址后需要重新扫码。只允许一台查看设备，换手机前可在电脑端断开配对。</p></details>
-<details><summary>数据与权限</summary><p>GitHub 只分发程序和更新。日志保存在电脑本地，手机只读。配对页面通过 HTTP 加载，请在可信网络使用。安卓相机用于扫码，安装权限用于更新。使用 Codex 时，交给 AI 的内容按你所使用的服务和设置处理。</p></details>
+<details><summary>安装时提示未知发布者怎么办？</summary><p>Windows 安装包尚无 Authenticode 证书，请先核对 <a href="https://github.com/takukaiyo/DistApp/releases/download/zhaoxi-v1.1.0/SHA256SUMS.txt">SHA-256 校验值</a> 和下载来源。APK 使用朝夕发布证书签名。请只从本页或官方 GitHub Releases 下载。</p></details>
+<details><summary>手机为什么显示未配对？</summary><p>请先将电脑和安卓都升级到 1.1.0。旧版的临时授权需要重新配对一次。二维码只提供电脑地址和身份，不能代替授权。电脑端「我的设备」与手机端「设备」均可移除配对。移除后再连接须重新同意。</p></details>
+<details><summary>数据与权限</summary><p>GitHub 只分发程序和更新。日志保存在电脑本地，手机只读。安卓端内置查看界面，配对后加密传输记录。请在可信局域网或 WireGuard 中使用。安卓相机用于扫码，安装权限用于更新。使用 Codex 时，交给 AI 的内容按你所使用的服务和设置处理。</p></details>
 </main>
 <footer><span>朝夕 · Zhaoxi</span><a href="https://github.com/takukaiyo/DistApp/releases">GitHub Releases ↗</a></footer>
 </body></html>
